@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexusGaming – Community</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo"><i class="fas fa-gamepad"></i> NEXUS<span>GAMING</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html">Games</a></li>
+      <li><a href="tournaments.html">Tournaments</a></li>
+      <li><a href="community.html" class="active">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="join-btn" onclick="window.location='contact.html'">Join Now</button>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1527192491265-7e15c55b1ed2?w=1600&q=80" alt="Community" class="page-hero-img"/>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="section-badge">JOIN THE FAMILY</p>
+    <h1>Our <span class="accent">Community</span></h1>
+    <p>12,000+ gamers. One team. Infinite battles.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+
+    <!-- COMMUNITY STATS -->
+    <div class="comm-stats">
+      <div class="cs-card"><i class="fas fa-users"></i><span class="cs-num">12,400+</span><span class="cs-label">Members</span></div>
+      <div class="cs-card"><i class="fas fa-trophy"></i><span class="cs-num">340+</span><span class="cs-label">Tournaments</span></div>
+      <div class="cs-card"><i class="fas fa-gamepad"></i><span class="cs-num">50K+</span><span class="cs-label">Matches Played</span></div>
+      <div class="cs-card"><i class="fas fa-flag"></i><span class="cs-num">18+</span><span class="cs-label">Active Teams</span></div>
+    </div>
+
+    <!-- LEADERBOARD -->
+    <div class="section-header" style="margin-top:4rem">
+      <p class="section-badge">RANKINGS</p>
+      <h2>Full <span class="accent">Leaderboard</span></h2>
+    </div>
+
+    <!-- Filter Tabs -->
+    <div class="lb-tabs">
+      <button class="lb-tab active" onclick="filterLB(this, 'all')">All Games</button>
+      <button class="lb-tab" onclick="filterLB(this, 'pubg')">PUBG</button>
+      <button class="lb-tab" onclick="filterLB(this, 'gta')">GTA 5</button>
+      <button class="lb-tab" onclick="filterLB(this, '8ball')">8 Ball</button>
+      <button class="lb-tab" onclick="filterLB(this, 'mw')">Most Wanted</button>
+    </div>
+
+    <div class="leaderboard full-lb">
+      <div class="lb-header">
+        <span>Rank</span><span>Player</span><span>Game</span><span>Country</span><span>Wins</span><span>Points</span>
+      </div>
+      <div class="lb-row gold" data-game="pubg"><span class="rank"><i class="fas fa-crown"></i> 1</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a1" alt=""/>ProSniper_PK</span><span>PUBG</span><span>🇵🇰 PAK</span><span>248</span><span class="pts">9,840</span></div>
+      <div class="lb-row silver" data-game="gta"><span class="rank">2</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a2" alt=""/>XxKingCarlos</span><span>GTA 5</span><span>🇵🇰 PAK</span><span>201</span><span class="pts">8,320</span></div>
+      <div class="lb-row bronze" data-game="8ball"><span class="rank">3</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a3" alt=""/>Cuemaster_99</span><span>8 Ball</span><span>🇵🇰 PAK</span><span>185</span><span class="pts">7,150</span></div>
+      <div class="lb-row" data-game="mw"><span class="rank">4</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a4" alt=""/>SpeedDemon_MW</span><span>Most Wanted</span><span>🇵🇰 PAK</span><span>170</span><span class="pts">6,800</span></div>
+      <div class="lb-row" data-game="pubg"><span class="rank">5</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a5" alt=""/>NightHawk47</span><span>PUBG</span><span>🇵🇰 PAK</span><span>162</span><span class="pts">6,480</span></div>
+      <div class="lb-row" data-game="gta"><span class="rank">6</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a6" alt=""/>GangsterZ_LTD</span><span>GTA 5</span><span>🇵🇰 PAK</span><span>145</span><span class="pts">5,900</span></div>
+      <div class="lb-row" data-game="8ball"><span class="rank">7</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a7" alt=""/>BallBreaker_X</span><span>8 Ball</span><span>🇵🇰 PAK</span><span>138</span><span class="pts">5,520</span></div>
+      <div class="lb-row" data-game="pubg"><span class="rank">8</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a8" alt=""/>ShadowKill3r</span><span>PUBG</span><span>🇵🇰 PAK</span><span>130</span><span class="pts">5,200</span></div>
+      <div class="lb-row" data-game="mw"><span class="rank">9</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a9" alt=""/>TurboKing99</span><span>Most Wanted</span><span>🇵🇰 PAK</span><span>122</span><span class="pts">4,880</span></div>
+      <div class="lb-row" data-game="gta"><span class="rank">10</span><span class="player"><img src="https://api.dicebear.com/7.x/bottts/svg?seed=a10" alt=""/>UrbanLegend_V</span><span>GTA 5</span><span>🇵🇰 PAK</span><span>115</span><span class="pts">4,600</span></div>
+    </div>
+
+    <!-- TEAM SECTION -->
+    <div class="section-header" style="margin-top:5rem">
+      <p class="section-badge">NEXUS SQUADS</p>
+      <h2>Top <span class="accent">Teams</span></h2>
+    </div>
+    <div class="teams-grid">
+      <div class="team-card">
+        <div class="team-logo" style="background:linear-gradient(135deg,#8e24aa,#ff6b35)"><i class="fas fa-skull-crossbones"></i></div>
+        <h4>Ghost Squad</h4>
+        <span>PUBG</span>
+        <p>15 Wins | Ranked #1</p>
+        <a href="contact.html" class="btn-ghost sm">Request Join</a>
+      </div>
+      <div class="team-card">
+        <div class="team-logo" style="background:linear-gradient(135deg,#1565c0,#00d4ff)"><i class="fas fa-car"></i></div>
+        <h4>Street Kings</h4>
+        <span>GTA 5 + Most Wanted</span>
+        <p>12 Wins | Ranked #2</p>
+        <a href="contact.html" class="btn-ghost sm">Request Join</a>
+      </div>
+      <div class="team-card">
+        <div class="team-logo" style="background:linear-gradient(135deg,#6a1b9a,#9b59b6)"><i class="fas fa-circle"></i></div>
+        <h4>Cue Force</h4>
+        <span>8 Ball Pool</span>
+        <p>10 Wins | Ranked #3</p>
+        <a href="contact.html" class="btn-ghost sm">Request Join</a>
+      </div>
+      <div class="team-card">
+        <div class="team-logo" style="background:linear-gradient(135deg,#2e7d32,#76ff03)"><i class="fas fa-crosshairs"></i></div>
+        <h4>Nexus Elite</h4>
+        <span>All Games / Esports</span>
+        <p>8 Wins | Ranked #4</p>
+        <a href="contact.html" class="btn-ghost sm">Request Join</a>
+      </div>
+    </div>
+
+    <!-- JOIN CTA -->
+    <div class="join-cta">
+      <h2>Ready to Join the <span class="accent">Nexus?</span></h2>
+      <p>Register now, pick your game, and start climbing the ranks.</p>
+      <a href="contact.html" class="btn-primary">Join NexusGaming Free</a>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand"><a href="index.html" class="logo"><i class="fas fa-gamepad"></i> NEXUS<span>GAMING</span></a><p>Pakistan's premier gaming community.</p><div class="socials"><a href="#"><i class="fab fa-discord"></i></a><a href="#"><i class="fab fa-youtube"></i></a><a href="#"><i class="fab fa-instagram"></i></a><a href="#"><i class="fab fa-twitter"></i></a></div></div>
+    <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="tournaments.html">Tournaments</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-links"><h4>Games</h4><ul><li><a href="#">GTA 5</a></li><li><a href="#">PUBG</a></li><li><a href="#">8 Ball Pool</a></li><li><a href="#">Most Wanted</a></li><li><a href="#">Esports</a></li></ul></div>
+    <div class="footer-links"><h4>Contact</h4><ul><li><i class="fas fa-map-marker-alt"></i> Islamabad, Pakistan</li><li><i class="fas fa-envelope"></i> nexus@gaming.pk</li><li><i class="fas fa-phone"></i> +92 300 1234567</li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 NexusGaming. All rights reserved.</p></div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

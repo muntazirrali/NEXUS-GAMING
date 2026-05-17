@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NexusGaming – Games</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo"><i class="fas fa-gamepad"></i> NEXUS<span>GAMING</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="games.html" class="active">Games</a></li>
+      <li><a href="tournaments.html">Tournaments</a></li>
+      <li><a href="community.html">Community</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="join-btn" onclick="window.location='contact.html'">Join Now</button>
+    <div class="hamburger" id="hamburger" onclick="toggleNav()"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+  <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1600&q=80" alt="Games" class="page-hero-img"/>
+  <div class="page-hero-overlay"></div>
+  <div class="page-hero-content">
+    <p class="section-badge">OUR LIBRARY</p>
+    <h1>Featured <span class="accent">Games</span></h1>
+    <p>Choose your battlefield and start competing today</p>
+  </div>
+</section>
+
+<!-- GAMES DETAIL SECTION -->
+<section class="section">
+  <div class="container">
+
+    <!-- GTA 5 -->
+    <div class="game-detail-card">
+      <div class="gd-image">
+        <img src="https://images.unsplash.com/photo-1612287230202-1ff1d85d1bdf?w=800&q=80" alt="GTA 5"/>
+        <span class="gd-badge" style="background:#ff6b35">Open World</span>
+      </div>
+      <div class="gd-info">
+        <h2>Grand Theft Auto V <span class="accent">— GTA 5</span></h2>
+        <p>Experience the ultimate open-world crime adventure. NexusGaming hosts exclusive GTA Online sessions, crew battles, heist competitions, and roleplay server events. Build your empire, race through Los Santos, or take down rival crews.</p>
+        <div class="gd-stats">
+          <div><i class="fas fa-users"></i> <strong>3,200+</strong> Players</div>
+          <div><i class="fas fa-trophy"></i> <strong>45</strong> Tournaments</div>
+          <div><i class="fas fa-star"></i> <strong>4.9</strong> Rating</div>
+        </div>
+        <a href="tournaments.html" class="btn-primary">Join Tournament</a>
+      </div>
+    </div>
+
+    <!-- PUBG -->
+    <div class="game-detail-card reverse">
+      <div class="gd-image">
+        <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?w=800&q=80" alt="PUBG"/>
+        <span class="gd-badge" style="background:#00d4ff">Battle Royale</span>
+      </div>
+      <div class="gd-info">
+        <h2>PUBG <span class="accent">— Battlegrounds</span></h2>
+        <p>Parachute in. Loot up. Be the last one standing. Our PUBG community runs weekly squad tournaments, solo ranked matches, and custom room events. Whether you play Mobile or PC, there's a spot for you at NexusGaming.</p>
+        <div class="gd-stats">
+          <div><i class="fas fa-users"></i> <strong>5,800+</strong> Players</div>
+          <div><i class="fas fa-trophy"></i> <strong>120</strong> Tournaments</div>
+          <div><i class="fas fa-star"></i> <strong>4.8</strong> Rating</div>
+        </div>
+        <a href="tournaments.html" class="btn-primary">Join Tournament</a>
+      </div>
+    </div>
+
+    <!-- 8 Ball Pool -->
+    <div class="game-detail-card">
+      <div class="gd-image">
+        <img src="https://images.unsplash.com/photo-1538481199705-c710c4e965fc?w=800&q=80" alt="8 Ball Pool"/>
+        <span class="gd-badge" style="background:#9b59b6">Sports</span>
+      </div>
+      <div class="gd-info">
+        <h2>8 Ball Pool <span class="accent">— Cue Masters</span></h2>
+        <p>The ultimate precision game. NexusGaming's 8 Ball Pool league features 1v1 ranked matchups, championship brackets, and seasonal leaderboards. Master your angles, spin, and strategy to climb to the top.</p>
+        <div class="gd-stats">
+          <div><i class="fas fa-users"></i> <strong>2,100+</strong> Players</div>
+          <div><i class="fas fa-trophy"></i> <strong>60</strong> Tournaments</div>
+          <div><i class="fas fa-star"></i> <strong>4.7</strong> Rating</div>
+        </div>
+        <a href="tournaments.html" class="btn-primary">Join Tournament</a>
+      </div>
+    </div>
+
+    <!-- Most Wanted -->
+    <div class="game-detail-card reverse">
+      <div class="gd-image">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80" alt="Most Wanted"/>
+        <span class="gd-badge" style="background:#f39c12">Racing</span>
+      </div>
+      <div class="gd-info">
+        <h2>NFS <span class="accent">— Most Wanted</span></h2>
+        <p>Outrun the cops. Beat the Blacklist. Our racing division hosts time trials, drift competitions, and circuit races. Tune your ride and prove you're the Most Wanted racer in the Nexus.</p>
+        <div class="gd-stats">
+          <div><i class="fas fa-users"></i> <strong>1,400+</strong> Players</div>
+          <div><i class="fas fa-trophy"></i> <strong>30</strong> Tournaments</div>
+          <div><i class="fas fa-star"></i> <strong>4.6</strong> Rating</div>
+        </div>
+        <a href="tournaments.html" class="btn-primary">Join Tournament</a>
+      </div>
+    </div>
+
+    <!-- Esports -->
+    <div class="game-detail-card">
+      <div class="gd-image">
+        <img src="https://images.unsplash.com/photo-1580327344181-c1163234e5a0?w=800&q=80" alt="Esports"/>
+        <span class="gd-badge" style="background:#2ecc71">Esports</span>
+      </div>
+      <div class="gd-info">
+        <h2>Esports <span class="accent">— Competitive Hub</span></h2>
+        <p>NexusGaming's Esports division covers all competitive titles — from national-level team leagues to 1v1 ladders. We broadcast matches live, provide analyst coverage, and connect talented players with team scouts.</p>
+        <div class="gd-stats">
+          <div><i class="fas fa-users"></i> <strong>8,000+</strong> Players</div>
+          <div><i class="fas fa-trophy"></i> <strong>200+</strong> Events</div>
+          <div><i class="fas fa-star"></i> <strong>5.0</strong> Rating</div>
+        </div>
+        <a href="tournaments.html" class="btn-primary">Explore Esports</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo"><i class="fas fa-gamepad"></i> NEXUS<span>GAMING</span></a>
+      <p>Pakistan's premier gaming community.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-discord"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+    <div class="footer-links"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="games.html">Games</a></li><li><a href="tournaments.html">Tournaments</a></li><li><a href="community.html">Community</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div class="footer-links"><h4>Games</h4><ul><li><a href="#">GTA 5</a></li><li><a href="#">PUBG</a></li><li><a href="#">8 Ball Pool</a></li><li><a href="#">Most Wanted</a></li><li><a href="#">Esports</a></li></ul></div>
+    <div class="footer-links"><h4>Contact</h4><ul><li><i class="fas fa-map-marker-alt"></i> Islamabad, Pakistan</li><li><i class="fas fa-envelope"></i> nexus@gaming.pk</li><li><i class="fas fa-phone"></i> +92 300 1234567</li></ul></div>
+  </div>
+  <div class="footer-bottom"><p>© 2025 NexusGaming. All rights reserved.</p></div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
